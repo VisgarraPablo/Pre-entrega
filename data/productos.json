@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Astrophytum",
+    "precio": 5000,
+    "img": "img/cactus1.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Rubispinus",
+    "precio": 22000,
+    "img": "img/cactus2.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Neoregelia",
+    "precio": 20000,
+    "img": "img/interior1.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Sensacion",
+    "precio": 27000,
+    "img": "img/interior2.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Echeveria Fury",
+    "precio": 19500,
+    "img": "img/sucu1.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Echeveria Raindrops",
+    "precio": 7500,
+    "img": "img/sucu2.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "Orquidea Phalaenopsis Violeta",
+    "precio": 45000,
+    "img": "img/orquidea1.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "Orquidea Phalaenopsis Amarilla",
+    "precio": 45000,
+    "img": "img/orquidea2.jpg"
+  }
+]
